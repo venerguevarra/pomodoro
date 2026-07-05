@@ -1,0 +1,5 @@
+Add your high-resolution background image to this folder as:
+
+background.jpg
+
+The app loads it from /background.jpg in src/index.css.
